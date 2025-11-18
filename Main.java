@@ -59,9 +59,9 @@ public class Main {
         Scanner s = new Scanner(System.in);
 
         // Predefined user accounts
-        User stu = new User("Tatsumi", "1425", "student", "1234");
-        User tea = new User("Keiko", "2847", "teacher", "1234");
-        User adm = new User("Hiroshi", "3918", "admin", "1234");
+        User stu = new User("Kaguya", "1825", "student", "1234");
+        User tea = new User("Naruto", "2547", "teacher", "1234");
+        User adm = new User("Sasuke", "3618", "admin", "1234");
 
         PM pm = new PM();
         SL sl = new SL();
@@ -197,9 +197,9 @@ public class Main {
         System.out.println("----------------");
         System.out.printf("%-10s | %-4s\n", "Name", "ID");
         System.out.println("----------------");
-        System.out.printf("%-10s | %-4s\n", "Tatsumi", "1425");
-        System.out.printf("%-10s | %-4s\n", "Keiko", "2847");
-        System.out.printf("%-10s | %-4s\n", "Hiroshi", "3918");
+        System.out.printf("%-10s | %-4s\n", "Kaguya", "1825");
+        System.out.printf("%-10s | %-4s\n", "Naruto", "2547");
+        System.out.printf("%-10s | %-4s\n", "Sasuke", "3618");
         System.out.println();
     }
           }
